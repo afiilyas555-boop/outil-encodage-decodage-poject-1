@@ -1,0 +1,146 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 30px 15px;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f1f5f9;
+    color: #1e293b;
+}
+
+.container {
+    width: min(720px, 100%);
+    margin: 25px auto;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 22px;
+}
+
+.logo {
+    width: 55px;
+    height: 55px;
+    display: grid;
+    place-items: center;
+    border-radius: 14px;
+    background: #2563eb;
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+h1 {
+    margin: 0 0 5px;
+    color: #0f172a;
+    font-size: 26px;
+}
+
+header p {
+    margin: 0;
+    color: #64748b;
+}
+
+.editor {
+    padding: 25px;
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px #0f172a0d;
+}
+
+label {
+    display: block;
+    margin: 12px 0 8px;
+    font-weight: bold;
+}
+
+textarea {
+    display: block;
+    width: 100%;
+    min-height: 145px;
+    padding: 13px;
+    resize: vertical;
+    border: 1px solid #cbd5e1;
+    border-radius: 9px;
+    outline: none;
+    font: 14px/1.6 Consolas, monospace;
+}
+
+textarea:focus {
+    border-color: #2563eb;
+    box-shadow: 0 0 0 3px #2563eb18;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin: 16px 0;
+}
+
+button {
+    padding: 11px 17px;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+button:hover {
+    filter: brightness(0.95);
+}
+
+.primary {
+    background: #2563eb;
+    color: white;
+}
+
+.secondary {
+    background: #0f766e;
+    color: white;
+}
+
+.clear {
+    background: #fee2e2;
+    color: #b91c1c;
+}
+
+.copy {
+    margin-top: 12px;
+    background: #e2e8f0;
+    color: #1e293b;
+}
+
+#message {
+    min-height: 20px;
+    margin-bottom: 0;
+    color: #15803d;
+    font-size: 13px;
+}
+
+footer {
+    margin-top: 18px;
+    text-align: center;
+    color: #64748b;
+    font-size: 13px;
+}
+
+@media (max-width: 520px) {
+    .editor {
+        padding: 17px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    .buttons button {
+        flex: 1 1 40%;
+    }
+}

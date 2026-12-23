@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encodeur et Décodeur</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <header>
+            <div class="logo">&lt;/&gt;</div>
+            <div>
+                <h1>Encodeur &amp; Décodeur</h1>
+                <p>Un outil simple pour encoder et décoder du texte.</p>
+            </div>
+        </header>
+
+        <section class="editor">
+            <label for="inputText">Texte à traiter</label>
+            <textarea id="inputText" placeholder="Écris ou colle ton texte ici..."></textarea>
+
+            <div class="buttons">
+                <button id="encodeBtn" class="primary" type="button">Encoder</button>
+                <button id="decodeBtn" class="secondary" type="button">Décoder</button>
+                <button id="clearBtn" class="clear" type="button">Effacer</button>
+            </div>
+
+            <label for="outputText">Résultat</label>
+            <textarea id="outputText" placeholder="Le résultat va apparaître ici..." readonly></textarea>
+
+            <button id="copyBtn" class="copy" type="button">Copier le résultat</button>
+            <p id="message" role="status"></p>
+        </section>
+
+        <footer>
+            <p>Projet JavaScript - Encodage et décodage Base64</p>
+        </footer>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
